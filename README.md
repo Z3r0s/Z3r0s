@@ -1,6 +1,10 @@
 <img src="./assets/z3r0s-research-banner.svg" width="860" alt="Z3r0s | Pentester and honeypot research">
 
-I’m a **pentester** who also builds and runs honeypots. I use decoy services to study what shows up in real traffic, then use that evidence to improve detection. I write security tooling in Go and Python.
+I’m a **pentester** focused on web and network security. I build and run honeypots to study what hits exposed services and turn that traffic into better detections. I write security tools in Go and Python.
+
+### Certification
+
+**[GXPN](https://www.giac.org/certifications/exploit-researcher-advanced-penetration-tester-gxpn/)** · GIAC Exploit Researcher and Advanced Penetration Tester
 
 ## Featured project: [Pulse-Vault](https://github.com/Z3r0s/Pulse-Vault)
 
