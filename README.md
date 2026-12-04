@@ -2,9 +2,10 @@
 
 I’m a **pentester** focused on web and network security. I build and run honeypots to study what hits exposed services and turn that traffic into better detections. I write security tools in Go and Python.
 
-### Certification
+### Selected certifications
 
-**[GXPN](https://www.giac.org/certifications/exploit-researcher-advanced-penetration-tester-gxpn/)** · GIAC Exploit Researcher and Advanced Penetration Tester
+- **[GXPN](https://www.giac.org/certifications/exploit-researcher-advanced-penetration-tester-gxpn/)** · GIAC Exploit Researcher and Advanced Penetration Tester
+- **[OSCE³](https://help.offsec.com/hc/en-us/articles/4403282452628-OSCE-FAQ)** · OffSec Certified Expert³
 
 ## Featured project: [Pulse-Vault](https://github.com/Z3r0s/Pulse-Vault)
 
