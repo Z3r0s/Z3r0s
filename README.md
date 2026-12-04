@@ -6,6 +6,9 @@ I’m a **pentester** focused on web and network security. I build and run honey
 
 - **[GXPN](https://www.giac.org/certifications/exploit-researcher-advanced-penetration-tester-gxpn/)** · GIAC Exploit Researcher and Advanced Penetration Tester
 - **[OSCE³](https://help.offsec.com/hc/en-us/articles/4403282452628-OSCE-FAQ)** · OffSec Certified Expert³
+- **[OSCP](https://www.offsec.com/courses/pen-200/)** · OffSec Certified Professional
+- **[CISSP](https://www.isc2.org/certifications/CISSP)** · Certified Information Systems Security Professional
+- **[Security+](https://comptiacdn.azureedge.net/webcontent/docs/default-source/public-documents/security-701-certification-guide_oct-final-%281%29.pdf#page=1)** · CompTIA Security+
 
 ## Featured project: [Pulse-Vault](https://github.com/Z3r0s/Pulse-Vault)
 
