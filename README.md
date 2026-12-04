@@ -1,74 +1,26 @@
-# Z3r0s
+<a href="https://github.com/Z3r0s?tab=repositories"><img src="./assets/profile-banner.svg" width="900" alt="Z3r0s — Security engineering, privacy, tooling, and defensive research"></a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2500&pause=700&color=FF003C&center=true&vCenter=true&width=900&lines=Cybersecurity+%26+Privacy;Pentesting+%7C+OSINT+%7C+Tooling;Breaking+things+to+make+them+stronger" alt="Typing SVG" />
-</p>
+I build security tools with Go and Python. I’m interested in how tools handle sensitive data, what they expose, and how you can verify that they behave as documented.
 
-<p align="center">
-  <a href="https://github.com/Z3r0s?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-FF003C?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-111111?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Cybersecurity" />
-  <img src="https://img.shields.io/badge/Mindset-Offensive%20%2B%20Defensive-FF003C?style=for-the-badge" alt="Mindset" />
-</p>
+## Featured project · [Pulse-Vault](https://github.com/Z3r0s/Pulse-Vault)
 
----
-
-## About Me
-
-I'm **Z3r0s**, a cybersecurity-focused developer who builds tools, studies attack paths, and works on making systems harder to break.
-
-My work usually sits somewhere between offensive security, defensive engineering, OSINT, automation, and infrastructure hardening. I like building practical tools that help people understand what is exposed, what is vulnerable, and what needs to be fixed.
-
-- Building security tooling, scanners, dashboards, and research platforms
-- Interested in web security, network security, OSINT, threat intelligence, and privacy
-- Focused on clean automation, real-world defensive value, and open-source projects
-- Always learning, always testing, always improving
-
----
-
-## Tech Stack
-
-### Languages
+Pulse-Vault is an open-source, offline file vault. It keeps files in one password-protected vault you control, with a desktop app and a CLI. No account or cloud sync required.
 
 <p>
-  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-111111?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
-  <img src="https://img.shields.io/badge/C%2B%2B-111111?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
-  <img src="https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-  <img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <a href="https://github.com/Z3r0s/Pulse-Vault"><img src="./assets/link-source.svg" width="156" height="36" alt="Source code"></a>
+  <a href="https://github.com/Z3r0s/Pulse-Vault/releases/latest"><img src="./assets/link-downloads.svg" width="146" height="36" alt="Downloads"></a>
+  <a href="https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/TWO_MINUTE_GUIDE.md"><img src="./assets/link-walkthrough.svg" width="165" height="36" alt="Desktop guide"></a>
+  <a href="https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/THREAT_MODEL.md"><img src="./assets/link-threat-model.svg" width="159" height="36" alt="Threat model"></a>
 </p>
 
-### Security & Research
+<a href="https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/TWO_MINUTE_GUIDE.md"><img src="https://raw.githubusercontent.com/Z3r0s/Pulse-Vault/main/docs/assets/pulse-vault-desktop.png" width="760" alt="Pulse-Vault desktop interface showing the vault workspace. Click to open the desktop guide."></a>
 
-<p>
-  <img src="https://img.shields.io/badge/Web%20Security-111111?style=for-the-badge&logo=owasp&logoColor=white" alt="Web Security" />
-  <img src="https://img.shields.io/badge/OSINT-111111?style=for-the-badge&logo=internetarchive&logoColor=white" alt="OSINT" />
-  <img src="https://img.shields.io/badge/Threat%20Intel-111111?style=for-the-badge&logo=virustotal&logoColor=white" alt="Threat Intelligence" />
-  <img src="https://img.shields.io/badge/Network%20Security-111111?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Network Security" />
-  <img src="https://img.shields.io/badge/Linux%20Hardening-111111?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux Hardening" />
-</p>
+<sub>Screenshot from the development branch. See <a href="https://github.com/Z3r0s/Pulse-Vault/releases/latest">the latest release</a> for the published build.</sub>
 
-### Tools I Use
+### Under the hood
 
-<p>
-  <img src="https://img.shields.io/badge/Nmap-111111?style=for-the-badge" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Wireshark-111111?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-111111?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Metasploit-111111?style=for-the-badge" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/Nginx-111111?style=for-the-badge&logo=nginx&logoColor=009639" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Cloudflare-111111?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
-</p>
+- [Performance notes](https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/PERFORMANCE.md): workload definitions, restore checks, and timing and memory measurements.
+- [Crypto protocol](https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/CRYPTO_PROTOCOL.md): the vault format, authentication, and design trade-offs.
+- [Tests](https://github.com/Z3r0s/Pulse-Vault/actions/workflows/test.yml) · [Report a security issue](https://github.com/Z3r0s/Pulse-Vault/blob/main/SECURITY.md)
 
----
-
-## What I Build
-
-```txt
-Security tooling      -> scanners, recon utilities, automation scripts
-Threat intelligence   -> DNS, infrastructure, honeypot, and exposure research
-Web security          -> secure Flask/FastAPI apps, dashboards, and APIs
-Infrastructure        -> Linux servers, NGINX, Cloudflare, Docker, logging
-Open-source projects  -> practical tools for developers and security researchers
+[Browse my public repositories](https://github.com/Z3r0s?tab=repositories)
