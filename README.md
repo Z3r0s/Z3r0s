@@ -1,26 +1,28 @@
-<a href="https://github.com/Z3r0s?tab=repositories"><img src="./assets/profile-banner.svg" width="900" alt="Z3r0s — Security engineering, privacy, tooling, and defensive research"></a>
+<img src="./assets/z3r0s-research-banner.svg" width="860" alt="Z3r0s | Pentester and honeypot research">
 
-I build security tools with Go and Python. I’m interested in how tools handle sensitive data, what they expose, and how you can verify that they behave as documented.
+I’m a **pentester** who also builds and runs honeypots. I use decoy services to study what shows up in real traffic, then use that evidence to improve detection. I write security tooling in Go and Python.
 
-## Featured project · [Pulse-Vault](https://github.com/Z3r0s/Pulse-Vault)
+## Featured project: [Pulse-Vault](https://github.com/Z3r0s/Pulse-Vault)
 
-Pulse-Vault is an open-source, offline file vault. It keeps files in one password-protected vault you control, with a desktop app and a CLI. No account or cloud sync required.
+An open-source, offline file vault for desktop and CLI. It keeps files in a password-protected vault you control, without an account or cloud sync.
 
 <p>
-  <a href="https://github.com/Z3r0s/Pulse-Vault"><img src="./assets/link-source.svg" width="156" height="36" alt="Source code"></a>
-  <a href="https://github.com/Z3r0s/Pulse-Vault/releases/latest"><img src="./assets/link-downloads.svg" width="146" height="36" alt="Downloads"></a>
-  <a href="https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/TWO_MINUTE_GUIDE.md"><img src="./assets/link-walkthrough.svg" width="165" height="36" alt="Desktop guide"></a>
-  <a href="https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/THREAT_MODEL.md"><img src="./assets/link-threat-model.svg" width="159" height="36" alt="Threat model"></a>
+  <a href="https://github.com/Z3r0s/Pulse-Vault"><img src="./assets/vault-code.svg" width="157" height="42" alt="Source"></a>
+  <a href="https://github.com/Z3r0s/Pulse-Vault/releases/latest"><img src="./assets/vault-release.svg" width="157" height="42" alt="Download"></a>
+  <a href="https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/TWO_MINUTE_GUIDE.md"><img src="./assets/vault-guide.svg" width="157" height="42" alt="Desktop guide"></a>
+  <a href="https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/THREAT_MODEL.md"><img src="./assets/vault-security.svg" width="157" height="42" alt="Threat model"></a>
 </p>
 
-<a href="https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/TWO_MINUTE_GUIDE.md"><img src="https://raw.githubusercontent.com/Z3r0s/Pulse-Vault/main/docs/assets/pulse-vault-desktop.png" width="760" alt="Pulse-Vault desktop interface showing the vault workspace. Click to open the desktop guide."></a>
+<a href="https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/TWO_MINUTE_GUIDE.md"><img src="https://raw.githubusercontent.com/Z3r0s/Pulse-Vault/main/docs/assets/pulse-vault-desktop.png" width="760" alt="Pulse-Vault desktop workspace. Open the desktop guide."></a>
 
-<sub>Screenshot from the development branch. See <a href="https://github.com/Z3r0s/Pulse-Vault/releases/latest">the latest release</a> for the published build.</sub>
+<sub>Development screenshot. <a href="https://github.com/Z3r0s/Pulse-Vault/releases/latest">See the current release.</a></sub>
 
-### Under the hood
+**Under the hood:** [Vault format](https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/CRYPTO_PROTOCOL.md) · [Benchmarks and restore checks](https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/PERFORMANCE.md) · [CI tests](https://github.com/Z3r0s/Pulse-Vault/actions/workflows/test.yml) · [Report a security issue](https://github.com/Z3r0s/Pulse-Vault/blob/main/SECURITY.md)
 
-- [Performance notes](https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/PERFORMANCE.md): workload definitions, restore checks, and timing and memory measurements.
-- [Crypto protocol](https://github.com/Z3r0s/Pulse-Vault/blob/main/docs/CRYPTO_PROTOCOL.md): the vault format, authentication, and design trade-offs.
-- [Tests](https://github.com/Z3r0s/Pulse-Vault/actions/workflows/test.yml) · [Report a security issue](https://github.com/Z3r0s/Pulse-Vault/blob/main/SECURITY.md)
+## What I work on
+
+- **Pentesting:** authorized web and network assessments, with findings that explain what broke and how to fix it.
+- **Honeypots and detection:** decoy services, session telemetry, and separating routine scans from traffic worth investigating.
+- **Security tooling:** local-first utilities and defensive automation.
 
 [Browse my public repositories](https://github.com/Z3r0s?tab=repositories)
